@@ -67,7 +67,7 @@ events.out.tfevents.*
 # ----------------------------
 # Dataset files (optional)
 # ----------------------------
-*.csv
+
 *.xlsx
 *.json
 *.pkl
